@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Move and Care · Private Relocation Office, Poland</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Move and Care is a private relocation office in Warsaw. Executives, families, capital and brands, moved to Poland with care. One point of contact, every detail handled.">
+<meta property="og:title" content="Move and Care · Private Relocation Office, Poland">
+<meta property="og:description" content="Executives, families, capital and brands. Moved to Poland, with care. One point of contact, every detail handled.">
+<meta property="og:image" content="https://moveandcare.pl/img/og.jpg">
+<meta property="og:url" content="https://moveandcare.pl/">
+<link rel="canonical" href="https://moveandcare.pl/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+
+/* Layout: warm editorial one-pager. Full-width bands alternate Warm White / Cream / Brown; one orange word per heading; photos from the studio session carry the brand. */
+:root{
+  --bg:#E7DAC6;        /* Sand paper */
+  --band:#FBF9F5;      /* Warm White spreads */
+  --line:rgba(77,34,14,.22);
+  --fg:#4D220E;        /* Brown */
+  --fg-soft:rgba(77,34,14,.76);
+  --accent:#EB5B25;    /* Orange */
+  --accent-ink:#FFFFFF;
+  --dark:#4D220E;      /* Brown bands */
+  --dark-fg:#FBF9F5;
+  --dark-line:rgba(251,249,245,.22);
+  --ph:#EB5B25;
+  --serif:"Athelas","Crimson Pro",Georgia,"Times New Roman",serif;
+  --sans:Arial,Helvetica,"Inter",sans-serif;
+  --gutter-l:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  --max:1180px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:var(--accent);color:#fff;padding:10px 16px;border-radius:999px;font:700 .85rem var(--sans);text-decoration:none}
+.skip:focus{left:16px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h1{font-size:clamp(2.5rem,7vw,4.6rem)}
+h2{font-size:clamp(2rem,4.6vw,3.2rem)}
+h3{font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.2}
+p{margin:0}
+em.o{font-style:italic;color:var(--accent)}
+.label{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-soft);font-weight:700}
+.wrap{max-width:var(--max);margin-inline:auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+section{padding-block:clamp(56px,9vw,120px)}
+.band{background:var(--band)}
+.dark{background:var(--dark);color:var(--dark-fg)}
+.dark .label{color:rgba(251,249,245,.7)}
+.dark .rule{background:var(--dark-line)}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+.lede{font-family:var(--serif);font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.35;max-width:34ch}
+.body{max-width:62ch;color:var(--fg-soft)}
+.dark .body{color:rgba(251,249,245,.8)}
+.stack{display:grid;gap:20px}
+.head{display:grid;gap:14px;margin-bottom:clamp(32px,5vw,56px)}
+.btn{display:inline-flex;align-items:center;gap:.6em;font-family:var(--sans);font-weight:700;font-size:.95rem;letter-spacing:.02em;text-decoration:none;padding:15px 24px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn-primary:hover{background:#d04f1d;border-color:#d04f1d}
+.btn-ghost{background:transparent;color:var(--fg);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--fg)}
+.dark .btn-ghost{color:var(--dark-fg);border-color:var(--dark-line)}
+.dark .btn-ghost:hover{border-color:var(--dark-fg)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ph{border:1.5px dashed var(--ph);border-radius:6px;padding:14px 16px;color:var(--ph);font-family:var(--sans);font-size:.85rem;line-height:1.45;background:transparent}
+.ph b{display:block;letter-spacing:.1em;text-transform:uppercase;font-size:.68rem;margin-bottom:4px}
+.photo{position:relative;overflow:hidden;background:rgba(77,34,14,.08)}
+.photo img{width:100%;height:100%;object-fit:cover}.photo picture{display:block;width:100%;height:100%}.banner picture{display:block}
+.photo .cap{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);background:linear-gradient(to top,rgba(77,34,14,.35),transparent)}
+
+/* NAV */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.nav .logo{display:block;height:30px;width:auto}
+.nav .logo img{height:100%;width:auto}
+.nav nav{display:none;gap:28px;font-size:.9rem;font-weight:700;letter-spacing:.02em}
+.nav nav a{text-decoration:none;opacity:.85}
+.nav nav a:hover{opacity:1;color:var(--accent)}
+.nav .btn{padding:11px 18px;font-size:.85rem}
+.nav .menu{display:inline-flex;background:none;border:1.5px solid var(--line);border-radius:999px;color:var(--fg);padding:10px 14px;font:700 .8rem var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.nav .mobile{display:grid;gap:4px;padding:8px 0 16px;font-weight:700}
+.nav .mobile a{text-decoration:none;padding:10px 0;border-top:1px solid var(--line)}
+@media (min-width:880px){.nav nav{display:flex}.nav .menu{display:none}.nav .mobile{display:none!important}}
+
+/* HERO */
+.hero{padding-block:0}
+.hero .grid{display:grid;gap:0}
+.hero .copy{padding-block:clamp(40px,6vw,96px);display:grid;gap:22px;align-content:center}
+.hero .copy h1{max-width:12ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.hero .photo{aspect-ratio:4/5;max-width:100%}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.78rem;color:var(--fg-soft);margin-top:8px}
+.hero .meta span::before{content:"·";margin-right:10px;color:var(--accent)}
+.hero .meta span:first-child::before{content:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.hero .copy>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .copy>*:nth-child(2){animation-delay:.08s}.hero .copy>*:nth-child(3){animation-delay:.16s}.hero .copy>*:nth-child(4){animation-delay:.24s}.hero .copy>*:nth-child(5){animation-delay:.32s}.hero .copy>*:nth-child(6){animation-delay:.4s}
+.hero .photo img{animation:fade 1s ease both}
+@media (min-width:880px){
+  .hero .wrap{max-width:none;padding-right:0}
+  .hero .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}
+  .hero .copy{padding-right:56px;padding-left:max(0px,calc((100vw - var(--max)) / 2))}
+  .hero .photo{aspect-ratio:auto;min-height:100%}
+}
+.hero-band{background:var(--band)}
+@media (min-width:880px){.hero-band{background:linear-gradient(90deg,var(--band) 50%,var(--bg) 50%)}}
+
+/* TWO SIDES */
+.sides{display:grid;gap:28px}
+.sides .col{display:grid;gap:14px;padding-top:18px;border-top:1px solid var(--line)}
+.sides .num{font-family:var(--serif);font-size:1.1rem;color:var(--accent)}
+.sides ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-family:var(--serif);font-size:1.35rem;line-height:1.25}
+.sides .quote{font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.15}
+@media (min-width:720px){.sides{grid-template-columns:1fr 1fr;gap:48px}}
+
+/* WHO */
+.who{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.who article{background:var(--band);padding:28px 24px;display:grid;gap:12px;align-content:start;transition:background .2s}
+.who article:hover{background:var(--band)}
+/* STATEMENT */
+.statement{text-align:center;display:grid;gap:22px;justify-items:center}
+.statement h2{font-size:clamp(2.4rem,6vw,4.4rem);max-width:14ch}
+.statement .rule{width:64px;height:2px;background:var(--accent)!important}
+.statement .sign{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--accent)}
+/* FAQ */
+.faq{display:grid;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 28px;align-items:center;gap:16px;padding:22px 0;font-family:var(--serif);font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--serif);font-size:1.7rem;color:var(--accent);text-align:center;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{color:var(--accent)}
+.faq .a{padding:0 0 24px;color:var(--fg-soft);max-width:62ch}
+.faq-grid{display:grid;gap:36px}
+@media (min-width:880px){.faq-grid{grid-template-columns:4fr 7fr;gap:72px;align-items:start}.faq-grid .head{margin:0}}
+.who h3{font-size:1.6rem}
+.who p{color:var(--fg-soft);font-size:.98rem}
+.who .tag{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+@media (min-width:640px){.who{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.who{grid-template-columns:repeat(4,1fr)}}
+
+/* HOW */
+.how{display:grid;gap:40px}
+.steps{display:grid;gap:0;counter-reset:s}
+.steps li{list-style:none;display:grid;grid-template-columns:52px 1fr;gap:12px;padding:22px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:1.4rem;color:var(--accent);line-height:1.2}
+.steps h3{font-size:1.45rem;margin-bottom:6px}
+.steps p{color:var(--fg-soft);font-size:.98rem;max-width:48ch}
+.how .photo{aspect-ratio:4/5}
+.how .fig .photo{aspect-ratio:4/5}
+@media (min-width:880px){.how{grid-template-columns:5fr 6fr;align-items:center;gap:64px}}
+
+/* SERVICES */
+.pk{display:grid;gap:18px}
+.pk article{border:1px solid var(--dark-line);padding:30px 26px;display:grid;gap:18px;align-content:start;position:relative}
+.pk article.rec{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.pk .rec .tag{position:absolute;top:-11px;left:24px;background:var(--accent);color:#fff;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:4px 10px;border-radius:999px}
+.pk h3{font-size:2rem}
+.pk .for{color:rgba(251,249,245,.75);font-size:.95rem;min-height:3.2em}
+.pk ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:.95rem}
+.pk li{padding-left:18px;position:relative}
+.pk li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.pk li.more{color:rgba(251,249,245,.7)}
+.pk .dur{font-family:var(--serif);font-size:1.15rem;border-top:1px solid var(--dark-line);padding-top:14px}
+.pk .dur small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
+@media (min-width:880px){.pk{grid-template-columns:repeat(3,1fr);gap:20px}}
+.alacarte{margin-top:40px;display:grid;gap:14px}
+.alacarte .chips{display:flex;flex-wrap:wrap;gap:8px}
+.alacarte .chips span{border:1px solid var(--dark-line);border-radius:999px;padding:7px 14px;font-size:.85rem}
+.svc-note{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:36px}
+
+/* ORDER (series) */
+.order{display:grid;gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.order a{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;background:var(--bg);padding:18px 0;text-decoration:none}
+.order a:hover h3{color:var(--accent)}
+.order .n{font-family:var(--serif);color:var(--accent);font-size:1.1rem}
+.order h3{font-size:1.3rem;transition:color .15s}
+.order p{color:var(--fg-soft);font-size:.9rem;margin-top:3px}
+.order .arr{font-family:var(--serif);font-size:1.4rem;color:var(--line)}
+.order a:hover .arr{color:var(--accent)}
+.order-grid{display:grid;gap:40px}
+@media (min-width:880px){.order-grid{grid-template-columns:4fr 7fr;gap:72px;align-items:start}.order-grid .head{position:sticky;top:96px;margin:0}}
+
+/* WHY */
+.why{display:grid;gap:34px 40px}
+.why div{display:grid;gap:10px;padding-top:18px;border-top:1px solid var(--line)}
+.why p{color:var(--fg-soft);font-size:.98rem}
+@media (min-width:640px){.why{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.why{grid-template-columns:repeat(3,1fr)}}
+
+/* CASES */
+.cases{display:grid;gap:18px}
+.cases article{background:var(--band);padding:28px 24px;display:grid;gap:16px;align-content:start;border:1px solid var(--line)}
+.cases dl{margin:0;display:grid;gap:12px}
+.cases dt{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.cases dd{margin:2px 0 0;font-size:.95rem;color:var(--fg-soft)}
+@media (min-width:880px){.cases{grid-template-columns:repeat(3,1fr)}}
+
+/* VOICES */
+.voices{display:grid;gap:36px}
+.voices blockquote{margin:0;display:grid;gap:18px}
+.voices .q{font-family:var(--serif);font-style:italic;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.25}
+.voices cite{font-style:normal;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.voices .q::before{content:"\201C";color:var(--accent);margin-right:.1em}
+@media (min-width:880px){.voices{grid-template-columns:1fr 1fr;gap:64px}}
+
+/* ABOUT */
+.founders{display:grid;gap:40px}
+.founder{display:grid;gap:18px}
+.founder .photo{aspect-ratio:4/5}
+.founder .role{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.founder h3{font-size:1.9rem}
+.founder p{color:var(--fg-soft);font-size:.98rem;max-width:44ch}
+@media (min-width:720px){.founders{grid-template-columns:1fr 1fr;gap:48px}}
+.about-intro{display:grid;gap:40px;margin-bottom:clamp(40px,6vw,72px)}
+.about-intro .photo{aspect-ratio:4/5}
+@media (min-width:880px){.about-intro{grid-template-columns:6fr 5fr;gap:72px;align-items:center}}
+
+/* CONTACT */
+.contact{display:grid;gap:44px}
+.cdata{display:grid;gap:22px}
+.cdata .row{display:grid;gap:4px;padding-top:14px;border-top:1px solid var(--line)}
+.cdata .row .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-soft);font-weight:700}
+.cdata .row .v{font-family:var(--serif);font-size:1.35rem;word-break:break-word}
+.cdata .row .v a{text-decoration:none}
+.cdata .row .v a:hover{color:var(--accent)}
+.copybtn{margin-left:10px;vertical-align:middle;background:none;border:1px solid var(--line);border-radius:999px;color:var(--fg);font:700 .68rem var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:6px 11px;cursor:pointer}
+.copybtn:hover{border-color:var(--fg)}
+form{display:grid;gap:16px;background:var(--bg);padding:28px 24px;border:1px solid var(--line)}
+form label{display:grid;gap:6px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-soft)}
+form input,form select,form textarea{font:1rem var(--sans);padding:13px 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg);width:100%}
+form textarea{min-height:110px;resize:vertical}
+form .two{display:grid;gap:16px}
+@media (min-width:600px){form .two{grid-template-columns:1fr 1fr}}
+form .fine{font-size:.8rem;color:var(--fg-soft);letter-spacing:0;text-transform:none;font-weight:400}
+form .ok{display:none;border-left:3px solid var(--accent);padding:10px 14px;font-size:.95rem}
+form .ok.show{display:block}
+@media (min-width:880px){.contact{grid-template-columns:5fr 6fr;gap:72px;align-items:start}}
+
+/* FOOTER */
+footer{background:var(--dark);color:var(--dark-fg);padding-block:56px 40px}
+footer .top{display:grid;gap:36px}
+footer .brand{display:grid;gap:16px}
+footer .brand img{height:34px;width:auto}
+footer .idblock{font-family:var(--serif);font-size:1.15rem;line-height:1.5}
+footer .idblock .sign{font-style:italic;color:var(--accent)}
+footer .cols{display:grid;gap:28px}
+footer .cols div{display:grid;gap:10px;font-size:.92rem}
+footer .cols .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.65;font-weight:700;margin-bottom:4px}
+footer a{text-decoration:none;opacity:.85}
+footer a:hover{opacity:1;color:var(--accent)}
+footer .legal{margin-top:44px;padding-top:20px;border-top:1px solid var(--dark-line);display:grid;gap:10px;font-size:.78rem;opacity:.7}
+@media (min-width:720px){footer .cols{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:880px){footer .top{grid-template-columns:5fr 7fr;gap:72px}}
+
+/* ===== MAGAZINE LAYER ===== */
+.cover{padding-block:0;background:var(--bg)}
+.cover-grid{display:grid;gap:0}
+.cover-fig{margin:0;background:#3a2214}
+.cover-fig{margin-left:calc(-1 * var(--gutter-l));margin-right:calc(-1 * var(--gutter-r))}
+.cover-fig picture{display:block}.cover-img{width:100%;height:auto;display:block}
+.toc{display:grid;gap:22px;align-content:center;padding-block:clamp(36px,5vw,64px)}
+.toc .label{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:12px;letter-spacing:.2em;font-size:.68rem}
+.toc .label::after{content:"Move and Care";font-weight:400;opacity:.8}
+.toc-list{list-style:none;margin:0;padding:0;display:grid}
+.toc-list a{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}
+.toc-list .n{font-family:var(--serif);font-style:italic;color:var(--accent);grid-row:span 2}
+.toc-list span:nth-child(2){font-family:var(--serif);font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.15;transition:color .15s}
+.toc-list .pg{font-size:.82rem;color:var(--fg-soft);font-style:italic;font-family:var(--serif)}
+.toc-list a:hover span:nth-child(2){color:var(--accent)}
+.opener{font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.18;letter-spacing:-.01em;max-width:18ch}
+.toc-id{font-family:var(--serif);font-size:1.15rem;line-height:1.45}
+.toc-id i{color:var(--accent)}
+.toc .ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media (min-width:880px){
+  .cover-grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center}
+  .cover-fig{margin:0;padding-block:40px;background:transparent}
+  .cover-img{max-height:min(88svh,880px);width:auto;max-width:100%;margin-inline:auto;box-shadow:0 18px 40px -24px rgba(77,34,14,.45)}
+}
+/* BANNER */
+.banner{padding-block:0;background:#6b3a16}
+.banner img{width:100%;height:auto;display:block;aspect-ratio:2256/382;object-fit:cover;object-position:right center}
+@media (max-width:700px){.banner img{aspect-ratio:3/1}}
+/* running heads */
+.head .label{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:12px;letter-spacing:.2em;font-size:.68rem}
+.head .label::after{content:"Move and Care · Poland";font-weight:400;opacity:.8}
+.dark .head .label{border-top-color:var(--dark-line)}
+.head{gap:18px}
+h2{font-size:clamp(2.3rem,5.4vw,3.9rem);letter-spacing:-.015em}
+.lede{font-style:italic}
+.sides .quote,.voices .q,.coverline p,.statement h2{letter-spacing:-.01em}
+.statement h2{font-size:clamp(2.8rem,7vw,5.4rem)}
+.statement .label{letter-spacing:.2em;font-size:.68rem}
+.photo .cap{font-family:var(--serif);font-style:italic;font-size:.9rem;letter-spacing:0;text-transform:none}
+.who .tag,.founder .role,.cases dt,.pk .rec .tag,.cdata .row .k,.sides .num{letter-spacing:.2em}
+.sides .num,.steps li::before,.order .n{font-style:italic}
+.btn{border-radius:0;padding:14px 22px;letter-spacing:.14em;text-transform:uppercase;font-size:.74rem}
+.nav .btn{padding:10px 16px}
+.nav .menu,.copybtn{border-radius:0}
+.nav{background:var(--bg)}
+.nav .wrap{min-height:56px}
+.nav .logo{height:26px}
+.nav nav{font-weight:400;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.faq summary::after{font-style:italic}
+footer .idblock{font-size:1.25rem}
+footer .brand img{height:30px}
+
+/* ===== REFINEMENTS ===== */
+main{counter-reset:page 1}
+.head .label{counter-increment:page}
+.head .label::after{content:"p. " counter(page,decimal-leading-zero)!important}
+.fig{margin:0;display:grid;gap:12px}
+.fig .cap,.figcap{font-family:var(--serif);font-style:italic;font-size:.95rem;color:var(--fg-soft);border-top:1px solid var(--line);padding-top:10px;margin:0}
+.pk .rec .tag{border-radius:0!important}
+.alacarte .chips{display:block;font-family:var(--serif);font-size:1.1rem;line-height:1.75}
+.alacarte .chips span{border:0!important;border-radius:0!important;padding:0!important;font-size:inherit!important}
+.alacarte .chips span+span::before{content:" \00b7 ";color:var(--accent);margin:0 .35em}
+.dropcap::first-letter{font-family:var(--serif);font-size:3.9em;float:left;line-height:.78;padding:.1em .14em 0 0;color:var(--accent)}
+.sides ul{font-style:italic;font-size:1.25rem!important}
+form input,form select,form textarea{border-radius:0!important}
+.who{grid-template-columns:1fr!important}
+@media (min-width:640px){.who{grid-template-columns:1fr 1fr!important}}
+.who h3{font-size:1.75rem}
+.who p{font-size:1.02rem;max-width:40ch}
+footer .idblock::after{content:"";display:block;width:64px;height:2px;background:var(--accent);margin-top:16px}
+.nav{border-bottom:1px solid var(--line)}
+
+/* ===== POLISH PASS 2 ===== */
+:root{--accent-small:#C84A17}
+.band{--accent-small:#C84A17}
+.who .tag,.sides .num,.steps li::before,.order .n,.cases dt,.founder .role,.faq summary::after,.voices .q::before,.cdata .row .k,.fig .cap,.figcap{color:var(--accent-small,var(--accent))}
+.cdata .row .k{color:var(--fg-soft)}
+.fig .cap,.figcap{color:var(--fg-soft)}
+.names{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-soft)}
+.names a{color:var(--accent-small,var(--accent));text-decoration:none;border-bottom:1px solid currentColor}
+.sticky-cta{position:fixed;--x:0;left:0;right:0;bottom:0;z-index:8;padding:10px var(--gutter-r) calc(10px + env(safe-area-inset-bottom,0px)) var(--gutter-l);background:rgba(77,34,14,.94);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.sticky-cta.on{transform:none}
+.sticky-cta .btn{width:100%;justify-content:center}
+@media (min-width:880px){.sticky-cta{display:none}}
+@media (max-width:879px){body.cta-on .nav .btn{display:none}body.cta-on{padding-bottom:72px}}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1px;background:var(--accent);transition:right .25s}
+.nav nav a:hover::after{right:0}
+.rv-pre{opacity:0;transform:translateY(18px)}
+.rv-in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+h1,h2,h3{hanging-punctuation:first}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Move and Care, home"><img src="img/logo_sec.svg" alt="Move and Care"></a>
+    <nav aria-label="Main">
+      <a href="#who">Who we move</a>
+      <a href="#how">How we work</a>
+      <a href="#services">Services</a>
+      <a href="#order">Poland, in the right order</a>
+      <a href="#about">About</a>
+    </nav>
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="btn btn-primary" href="#contact">Write to us</a>
+      <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="mobileNav">Menu</button>
+    </div>
+  </div>
+  <div class="wrap mobile" id="mobileNav" hidden>
+    <a href="#who">Who we move</a>
+    <a href="#how">How we work</a>
+    <a href="#services">Services</a>
+    <a href="#order">Poland, in the right order</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+<h1 class="sr-only">Move and Care. Private Relocation Office, Poland. Executives, families, capital and brands, moved to Poland with care.</h1>
+
+<!-- 1. HERO (cover) -->
+<section class="cover">
+  <div class="wrap cover-grid">
+    <figure class="cover-fig">
+      <picture><source type="image/webp" srcset="img/cover-720.webp 720w, img/cover-1080.webp 1080w" sizes="(min-width:880px) 58vw, 100vw"><img src="img/cover-1080.jpg" srcset="img/cover-720.jpg 720w, img/cover-1080.jpg 1080w" sizes="(min-width:880px) 58vw, 100vw" class="cover-img" width="1080" height="1350"  alt="Move and Care, issue 01, Warsaw. Cover: Anna standing and Aleksandra seated in a rust armchair in a wood-panelled studio. Hello, we're here. Executives, families, capital and brands. Moved to Poland, with care." fetchpriority="high"></picture>
+    </figure>
+    <div class="toc">
+      <p class="label">From the office</p>
+      <p class="opener">Moving to Poland, with care.</p>
+      <p class="body">Move and Care is a private relocation office in Warsaw. We move executives, families, capital and brands to Poland, and we stay after they arrive. You write to one person. That person talks to everyone else.</p>
+      <p class="toc-id">Private Relocation Office · Poland<br>One point of contact.<br>Polish · English · Russian · French<br><i>We move. We care.</i></p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#contact">Write to us</a>
+        <a class="btn btn-ghost" href="#who">Open the issue ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. TWO SIDES -->
+<section>
+  <div class="wrap">
+    <div class="head">
+      <p class="label">The two sides</p>
+      <h2>Relocation has <em class="o">two</em> sides.</h2>
+    </div>
+    <div class="sides">
+      <div class="col">
+        <span class="num">01</span>
+        <ul>
+          <li>Visas and residence cards</li>
+          <li>Leases in a language you don’t read</li>
+          <li>School waiting lists</li>
+          <li>PESEL, bank, insurance, car</li>
+          <li>Deadlines that don’t move</li>
+        </ul>
+      </div>
+      <div class="col">
+        <span class="num">02</span>
+        <p class="quote">The morning you open the door and someone has already handled it.</p>
+        <p class="body">We work on the second one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. WHO WE MOVE -->
+<section class="band" id="who">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">Who we move</p>
+      <h2>Four kinds of arrival. <em class="o">One</em> office.</h2>
+      <p class="body">Every move to Poland has a different shape. The way we run it is the same: one person who knows your file, every provider briefed, nothing left for you to chase.</p>
+    </div>
+    <div class="who">
+      <article>
+        <span class="tag">Executives</span>
+        <h3>A new role, without the admin.</h3>
+        <p>Residence and work permits, a home near the office or the airport, a bank account before payday, and a calendar that already holds every appointment.</p>
+      </article>
+      <article>
+        <span class="tag">Families</span>
+        <h3>A school place before you sign a lease.</h3>
+        <p>International schools and nurseries, an English-speaking paediatrician, a partner who lands with a plan too, and the dog’s paperwork done in the right order.</p>
+      </article>
+      <article>
+        <span class="tag">Capital</span>
+        <h3>Wealth that moves with you.</h3>
+        <p>Tax residency timing, banking and property introductions, our lawyer on the contracts, and the right advisers on your first call rather than after the fact.</p>
+      </article>
+      <article>
+        <span class="tag">Brands</span>
+        <h3>Opening your first door in Poland.</h3>
+        <p>Company registration, bank and accounting, office and address, team permits, and the relocation of the managers who will run it.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW WE WORK -->
+<section id="how">
+  <div class="wrap">
+    <div class="how">
+      <figure class="fig">
+        <div class="photo"><picture><source type="image/webp" srcset="img/work-700.webp 700w, img/work-1120.webp 1120w" sizes="(min-width:880px) 45vw, 100vw"><img src="img/work-1120.jpg" srcset="img/work-700.jpg 700w, img/work-1120.jpg 1120w" sizes="(min-width:880px) 45vw, 100vw" alt="Aleksandra and Anna on a cream sofa, mid-conversation, with a planner and phone between them"></picture></div>
+        <figcaption class="figcap">Every move starts with a conversation.</figcaption>
+      </figure>
+      <div>
+        <div class="head">
+          <p class="label">How we work</p>
+          <h2><em class="o">Four</em> steps, written down.</h2>
+          <p class="body">You will always know what happens next, who is doing it, and when it is done.</p>
+        </div>
+        <ol class="steps">
+          <li><div><h3>Listen</h3><p>A first conversation about who is moving, when, and what a good first month looks like for you. No forms, no sales pitch, just the questions that shape the plan.</p></div></li>
+          <li><div><h3>Plan every deadline</h3><p>Within days you receive one written plan: permits, home, school, bank, health, car, pets. Every item has a date, and every date is ours to keep.</p></div></li>
+          <li><div><h3>Coordinate every provider</h3><p>Lawyers, landlords, schools, clinics, movers, banks. We brief them, chase them, and sit with you in the offices where presence is required.</p></div></li>
+          <li><div><h3>Stay after arrival</h3><p>The move is not over when the boxes arrive. We stay for the first months: the second visit to the office, the vet, the question you did not know to ask.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SERVICES -->
+<section class="dark" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">Services</p>
+      <h2>Three ways to <em class="o">arrive</em>.</h2>
+      <p class="body">Every relocation is quoted individually after the first conversation. These packages show the shape of what we do; the scope is adjusted to your household or company.</p>
+    </div>
+    <div class="pk">
+      <article>
+        <h3>Essential</h3>
+        <p class="for">For a single executive or couple who needs the ground prepared, and will handle the rest themselves.</p>
+        <ul>
+          <li>Relocation plan with every deadline</li>
+          <li>Home search and viewings</li>
+          <li>Lease review in English and Polish</li>
+          <li>PESEL and address registration</li>
+        </ul>
+        <p class="dur"><small>Typical timeline</small>2 to 3 weeks</p>
+      </article>
+      <article class="rec">
+        <span class="tag">Most chosen</span>
+        <h3>Complete</h3>
+        <p class="for">For executives and families who want one point of contact from the first call to the first weeks in Poland.</p>
+        <ul>
+          <li>Everything in Essential</li>
+          <li>Work permit and residence filings</li>
+          <li>Move coordination and check-in, utilities set up</li>
+          <li>Bank account and mobile plan</li>
+          <li>Healthcare package and doctors</li>
+          <li>Arrival welcome and city orientation</li>
+        </ul>
+        <p class="dur"><small>Typical timeline</small>4 to 6 weeks</p>
+      </article>
+      <article>
+        <h3>Premium</h3>
+        <p class="for">For families, partners and pets, with a home set up before you land and our support through the first season.</p>
+        <ul>
+          <li>Everything in Complete</li>
+          <li>Residence card for the whole family</li>
+          <li>School and nursery placement</li>
+          <li>Partner support and home set-up</li>
+          <li>Pet relocation, chip to paperwork</li>
+          <li>Three months of aftercare</li>
+        </ul>
+        <p class="dur"><small>Typical timeline</small>8 to 12 weeks, plus 3 months of aftercare</p>
+      </article>
+    </div>
+    <div class="alacarte">
+      <p class="label">Added to any package</p>
+      <div class="chips">
+        <span>Extra family member</span><span>Second city</span><span>Driving licence exchange</span><span>Car lease or purchase</span><span>Tax &amp; wealth introduction</span><span>Storage</span><span>Temporary housing</span><span>Interior &amp; furnishing</span><span>Domestic staff</span><span>Departure &amp; lease closure</span>
+      </div>
+    </div>
+    <div class="svc-note">
+      <a class="btn btn-primary" href="#contact">Ask for an estimate</a>
+      <p class="body" style="max-width:52ch">Estimates are sent within a few days of the first conversation, in English or Polish, with an NDA on request. We also speak Russian and French.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. POLAND, IN THE RIGHT ORDER -->
+<section id="order">
+  <div class="wrap">
+    <div class="order-grid">
+      <div class="head">
+        <p class="label">Our guide</p>
+        <h2>Poland, in the <span style="white-space:nowrap">right <em class="o">order</em>.</span></h2>
+        <p class="body">Most relocation mistakes are not mistakes of effort. They are mistakes of sequence: signing a lease before the school confirms a place, landing before the tax year is understood. This is the order we use with every client.</p>
+      </div>
+      <div class="order">
+        <a href="#contact"><span class="n">01</span><span><h3>Right to stay</h3><p>EU citizens register; everyone else needs a residence card, Blue Card or work permit. Families need family reunification. We file and track it.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">02</span><span><h3>Healthcare</h3><p>Public NFZ, private packages, or both. An English-speaking doctor in the same district as the school.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">03</span><span><h3>Tax, before you land</h3><p>Residency, the timing of the move against the tax year, reliefs you may qualify for. A tax adviser on the first call, not after.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">04</span><span><h3>What Poland actually costs</h3><p>Warsaw, Kraków, Wrocław, Tricity, Poznań. Rent, international school, childcare, car. A budget for your household.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">05</span><span><h3>Where to live</h3><p>Not which city is pretty. How often you fly, where the school is, how you commute. A shortlist of districts and a visit.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">06</span><span><h3>The scouting visit</h3><p>Two or three days in Poland with us: districts, schools, apartments, doctor, bank. People change their minds after one walk.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">07</span><span><h3>Schools &amp; family</h3><p>IB, British and American schools, admission windows, waiting lists, nurseries. A place confirmed before you sign a lease.</p></span><span class="arr">→</span></a>
+        <a href="#contact"><span class="n">08</span><span><h3>Home, car, dog, boxes</h3><p>Lease terms, deposits, contracts in English, driving licence, pet passport, the movers. One schedule, one contact.</p></span><span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. WHY US -->
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <p class="label">Why Move and Care</p>
+      <h2>Why one <em class="o">number</em> is enough.</h2>
+    </div>
+    <div class="why">
+      <div><h3>One point of contact</h3><p>You write to one person. That person knows your file, your dates and your dog’s name, and talks to everyone else.</p></div>
+      <div><h3>Two founders, no handover</h3><p>Aleksandra and Anna run every relocation themselves. You are never passed to a junior or a call centre.</p></div>
+      <div><h3>In the room with you</h3><p>Viewings, the registration office, the school interview, the bank. Where presence matters, we are there, and we translate.</p></div>
+      <div><h3>Four languages, one office</h3><p>We work in English, Polish, Russian and French. Every lease and agreement is reviewed in Polish and explained to you in the language you think in.</p></div>
+      <div><h3>A lawyer on the team</h3><p>Permits, residence cards and lease contracts are reviewed by our own lawyer, not an outside referral. Tax advisers, paediatricians and vets are introduced at the start, so advice comes before decisions.</p></div>
+      <div><h3>We stay after arrival</h3><p>The first months are when the small questions appear. We keep answering them.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7b. STATEMENT -->
+<section>
+  <div class="wrap">
+    <div class="statement">
+      <p class="label">Our promise</p>
+      <h2>The <em class="o">calm</em> side of moving.</h2>
+      <hr class="rule" style="background:var(--line)">
+      <p class="sign">We move. We care.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-intro">
+      <div>
+        <div class="head" style="margin-bottom:24px">
+          <p class="label">About</p>
+          <h2>Hello, we’re <em class="o">here</em>.</h2>
+        </div>
+        <div class="stack">
+          <p class="lede">Move and Care is a private relocation office in Warsaw, run by two people who answer their own phones.</p>
+          <p class="body dropcap">We started it because the relocations we had seen were either corporate and anonymous, or warm and disorganised. We wanted both the warmth and the plan. Every file in this office has two names on it: ours. Behind them stands a small team, including our own lawyer, who reads every permit application and every lease before you sign.</p>
+        </div>
+      </div>
+      <div class="photo">
+        <picture><source type="image/webp" srcset="img/about-700.webp 700w, img/about-1120.webp 1120w" sizes="(min-width:880px) 42vw, 100vw"><img src="img/about-1120.jpg" srcset="img/about-700.jpg 700w, img/about-1120.jpg 1120w" sizes="(min-width:880px) 42vw, 100vw" alt="Anna seated on the back of a cream sofa and Aleksandra on the floor beside it"></picture>
+      </div>
+    </div>
+    <div class="founders">
+      <div class="founder">
+        <div class="photo"><picture><source type="image/webp" srcset="img/aleksandra-700.webp 700w, img/aleksandra-1120.webp 1120w" sizes="(min-width:720px) 48vw, 100vw"><img src="img/aleksandra-1120.jpg" srcset="img/aleksandra-700.jpg 700w, img/aleksandra-1120.jpg 1120w" sizes="(min-width:720px) 48vw, 100vw" alt="Portrait of Aleksandra Łojewska in a white blouse against a wood-panelled wall"></picture></div>
+        <span class="role">Co-owner</span>
+        <h3>Aleksandra Łojewska</h3>
+      </div>
+      <div class="founder">
+        <div class="photo"><picture><source type="image/webp" srcset="img/anna-700.webp 700w, img/anna-1120.webp 1120w" sizes="(min-width:720px) 48vw, 100vw"><img src="img/anna-1120.jpg" srcset="img/anna-700.jpg 700w, img/anna-1120.jpg 1120w" sizes="(min-width:720px) 48vw, 100vw" alt="Portrait of Anna Wiłkomirska with a camel sweater over her shoulders, beside a round mirror"></picture></div>
+        <span class="role">Co-owner</span>
+        <h3>Anna Wiłkomirska</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10b. FAQ -->
+<section>
+  <div class="wrap">
+    <div class="faq-grid">
+      <div class="head">
+        <p class="label">Questions we hear first</p>
+        <h2>Before you <em class="o">write</em>.</h2>
+        <p class="body">Short answers to the questions almost every first message contains. Everything else we answer on the call.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Which languages do you work in?</summary>
+          <p class="a">English, Polish, Russian and French, in the office and on the phone. Contracts and official letters are in Polish; we read them with you in your language, and our lawyer explains what they mean before you sign.</p>
+        </details>
+        <details>
+          <summary>Do you only work in Warsaw?</summary>
+          <p class="a">We are based in Warsaw and work across Poland: Kraków, Wrocław, the Tricity, Poznań and smaller cities. A second city can be added to any package.</p>
+        </details>
+        <details>
+          <summary>How early should we get in touch?</summary>
+          <p class="a">As early as you can. Residence permits and school places take weeks, sometimes months, and the order in which you do things matters more than the speed. If the move is already next month, write anyway; we will tell you honestly what is still possible.</p>
+        </details>
+        <details>
+          <summary>Do we need to visit Poland before we move?</summary>
+          <p class="a">No. We can run viewings and school visits for you by video. That said, a two or three day scouting visit with us changes most people’s minds about where they want to live, so we recommend one when the calendar allows.</p>
+        </details>
+        <details>
+          <summary>Do you give legal and tax advice?</summary>
+          <p class="a">Legal, yes: there is a lawyer on our team who handles residence and work permits, reviews leases and company documents, and sits in on the first conversation when the case calls for it. Tax, through partners: we bring a licensed tax adviser in early and coordinate their work with everything else, so advice comes before decisions and one plan holds it all together.</p>
+        </details>
+        <details>
+          <summary>Can you relocate a whole team, or open our company in Poland?</summary>
+          <p class="a">Yes. For companies we run market entry in six steps: company registration, bank and accounting, office and address, team permits, relocation of the managers and their families, and the first ninety days. Ask for the Brands estimate.</p>
+        </details>
+        <details>
+          <summary>What about our dog, cat, or horse?</summary>
+          <p class="a">Pets travel with care. Microchip, vaccinations, passport, airline rules and a vet in your new district, all in the right order and on time. Pet relocation is included in Premium and can be added to any other package.</p>
+        </details>
+        <details>
+          <summary>How do you charge?</summary>
+          <p class="a">With a fixed estimate, sent after the first conversation and valid for thirty days. Half is due on signing and half on the day you arrive. Official fees, lawyers, movers, deposits and tuition are paid directly and are not part of our fee.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10c. BANNER -->
+<section class="banner" aria-label="One point of contact. Every detail handled. We move. We care.">
+  <picture><source type="image/webp" srcset="img/banner-1200.webp 1200w, img/banner-2256.webp 2256w" sizes="100vw"><img src="img/banner-2256.jpg" srcset="img/banner-1200.jpg 1200w, img/banner-2256.jpg 2256w" sizes="100vw" alt="Private Relocation Office · Poland. One point of contact. Every detail handled. We move. We care." loading="lazy"></picture>
+</section>
+
+<!-- 11. CONTACT -->
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <div class="head">
+          <p class="label">Contact</p>
+          <h2>Moving to <em class="o">Poland</em>? Write to us.</h2>
+          <p class="body">Tell us who is moving and roughly when. We reply within one working day with a short list of questions and a proposed first call.</p>
+        </div>
+        <div class="cdata">
+          <div class="row"><span class="k">E-mail</span><span class="v"><a href="mailto:hello@moveandcare.pl" id="mail">hello@moveandcare.pl</a><button class="copybtn" id="copyMail" type="button">Copy</button></span></div>
+          <div class="row"><span class="k">Aleksandra</span><span class="v"><a href="tel:+48512202138">+48 512 202 138</a></span></div>
+          <div class="row"><span class="k">Anna</span><span class="v"><a href="tel:+48888996669">+48 888 996 669</a></span></div>
+          <div class="row"><span class="k">Office</span><span class="v">Warsaw, Poland</span></div>
+          <div class="row"><span class="k">Elsewhere</span><span class="v" style="font-size:1.05rem;font-family:var(--sans)"><a href="https://www.instagram.com/moveandcare" target="_blank" rel="noopener">Instagram @moveandcare</a> · <a href="https://www.linkedin.com/company/move-and-care-poland" target="_blank" rel="noopener">LinkedIn</a></span></div>
+        </div>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="two">
+          <label>Name<input id="f_name" name="name" type="text" autocomplete="name" required></label>
+          <label>E-mail<input id="f_email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="two">
+          <label>Who is moving
+            <select id="f_who" name="who">
+              <option>An executive</option><option>A family</option><option>A company or brand</option><option>Capital or property</option><option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Planned arrival<select id="f_when" name="when"><option value="">Choose a month</option></select></label>
+        </div>
+        <label>Moving from<input id="f_from" name="from" type="text" autocomplete="country-name" placeholder="City or country"></label>
+        <label>Anything we should know<textarea id="f_msg" name="message" placeholder="City, school needs, pets, a deadline that matters."></textarea></label>
+        <p class="fine">We only use this to reply to you. Legal questions go to the lawyer on our team, tax questions to our partner advisers; this form is not legal or tax advice.</p>
+        <div><button class="btn btn-primary" type="submit">Send message</button></div>
+        <p class="ok" id="formOk" role="status">Thank you. Your e-mail app should open with the message ready to send. If it does not, write to <a href="mailto:hello@moveandcare.pl">hello@moveandcare.pl</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <img src="img/logo_secw.svg" alt="Move and Care">
+        <p class="idblock">Private Relocation Office · Poland<br>Executives, families, capital &amp; brands.<br>Moved here, every detail handled.<br>One point of contact. Four languages.<br><span class="sign">We move. We care.</span></p>
+      </div>
+      <div class="cols">
+        <div>
+          <span class="k">Office</span>
+          <a href="#who">Who we move</a><a href="#how">How we work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+        </div>
+        <div>
+          <span class="k">Guide</span>
+          <a href="#order">Poland, in the right order</a><a href="#order">Right to stay</a><a href="#order">Schools &amp; family</a><a href="#order">What Poland costs</a><a href="#order">Opening in Poland</a>
+        </div>
+        <div>
+          <span class="k">Reach us</span>
+          <a href="mailto:hello@moveandcare.pl">hello@moveandcare.pl</a><a href="https://www.instagram.com/moveandcare" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/move-and-care-poland" target="_blank" rel="noopener">LinkedIn</a><span>Warsaw, Poland</span>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      <p>Legal matters are handled by the lawyer on our team; tax matters by licensed partner advisers. Move and Care itself is not a law firm or a tax adviser.</p>
+      <p>© <span id="yr">2026</span> Move and Care · <a href="privacy.html">Privacy policy</a></p>
+    </div>
+  </div>
+</footer>
+<div class="sticky-cta" id="stickyCta"><a class="btn btn-primary" href="#contact">Write to us</a></div>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),nav=document.getElementById('mobileNav');
+  btn.addEventListener('click',function(){var open=!nav.hidden;nav.hidden=open;btn.setAttribute('aria-expanded',String(!open));});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.hidden=true;btn.setAttribute('aria-expanded','false');}});
+  var cp=document.getElementById('copyMail');
+  cp.addEventListener('click',function(){
+    var t='hello@moveandcare.pl';
+    function done(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy';},1600);}
+    try{navigator.clipboard.writeText(t).then(done,fallback);}catch(e){fallback();}
+    function fallback(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail'));var s=window.getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Selected';setTimeout(function(){cp.textContent='Copy';},1600);}
+  });
+  var f=document.getElementById('contactForm');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true;['f_name','f_email'].forEach(function(id){var el=document.getElementById(id);if(!el.value.trim()){ok=false;el.style.borderColor='#EB5B25';}else{el.style.borderColor='';}});
+    if(ok){var v=function(id){var el=document.getElementById(id);return el?el.value:'';};
+      var body='Name: '+v('f_name')+'\nE-mail: '+v('f_email')+'\nWho is moving: '+v('f_who')+'\nPlanned arrival: '+v('f_when')+'\nMoving from: '+v('f_from')+'\n\n'+v('f_msg');
+      document.getElementById('formOk').classList.add('show');f.querySelector('button[type=submit]').textContent='Opening your e-mail…';
+      window.location.href='mailto:hello@moveandcare.pl?subject='+encodeURIComponent('Moving to Poland: '+v('f_name'))+'&body='+encodeURIComponent(body);}
+  });
+  try{document.getElementById('yr').textContent=new Date().getFullYear();}catch(e){}
+})();
+</script>
+
+<script>
+(function(){
+  /* sticky mobile CTA after the cover */
+  var sc=document.getElementById('stickyCta'),cv=document.querySelector('.cover'),ct=document.getElementById('contact');
+  function tick(){if(!sc||!cv)return;var y=window.scrollY,past=y>cv.offsetTop+cv.offsetHeight-80;var atContact=ct&&y+window.innerHeight>ct.offsetTop+120;sc.classList.toggle('on',past&&!atContact);document.body.classList.toggle('cta-on',past&&!atContact);}
+  window.addEventListener('scroll',tick,{passive:true});tick();
+  /* reveal sections below the fold only (everything is visible at rest) */
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var els=document.querySelectorAll('main section .wrap > *');
+    var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('rv-pre');e.target.classList.add('rv-in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top>window.innerHeight){el.classList.add('rv-pre');io.observe(el);}});
+  }
+  /* month select */
+  var sel=document.getElementById('f_when');
+  if(sel&&sel.tagName==='SELECT'){var d=new Date(),m=['January','February','March','April','May','June','July','August','September','October','November','December'];
+    for(var i=1;i<=18;i++){var x=new Date(d.getFullYear(),d.getMonth()+i,1);var o=document.createElement('option');o.textContent=m[x.getMonth()]+' '+x.getFullYear();sel.appendChild(o);}
+    var o2=document.createElement('option');o2.textContent='Later / not sure yet';sel.appendChild(o2);}
+})();
+</script>
+</body>
+</html>
